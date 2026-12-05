@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "name": "Gül Kebap",
+    "place": "Konak",
+    "kind": "Kebap",
+    "city": "İzmir",
+    "price": "550-1000",
+    "map": "https://share.google/RuxKIwExdMULSkXFf",
+    "note": "Gül Kebap Special tercih ettim 2 katlı Kemeraltı'nda bir dükkan. Doyurucuydu diyebilirim fakat süper bir lezzetti de diyemem. Fiyatını ise makul buldum 570 tl idi.",
+    "rating": 7,
+    "rec": true,
+    "photo": "images/1796499765553.jpg",
+    "ts": 1796499767679,
+    "id": "1796499767679"
+  }
+]
