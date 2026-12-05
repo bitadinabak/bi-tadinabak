@@ -55,6 +55,12 @@ button:disabled{opacity:.6;cursor:wait}
 .admin button{font-size:.8rem}
 .admin form{margin-top:10px;text-align:left}
 [hidden]{display:none!important}
+.lv{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.lv label{display:flex;gap:5px;align-items:center}
+.lv input{width:auto}
+.pr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.pr .tag{margin:0}
+.tag.uygun{background:#2e7d4f}.tag.orta{background:#9a6b00}.tag.pahali{background:#b3362b}
 </style>
 </head>
 <body>
@@ -76,6 +82,16 @@ button:disabled{opacity:.6;cursor:wait}
     <input id="photo" type="file" accept="image/*">
   </div>
   <input id="maplink" type="url" placeholder="Google Haritalar linki (konum)" maxlength="300">
+  <div class="lv"><span>Fiyat:</span>
+    <label><input type="radio" name="level" value="" checked> Belirtme</label>
+    <label><input type="radio" name="level" value="uygun"> 🟢 Uygun</label>
+    <label><input type="radio" name="level" value="orta"> 🟡 Orta</label>
+    <label><input type="radio" name="level" value="pahali"> 🔴 Pahalı</label>
+  </div>
+  <div class="lv"><span>Gittiğim tarih (isteğe bağlı):</span>
+    <select id="vm" style="width:auto"><option value="">Ay</option></select>
+    <select id="vy" style="width:auto"><option value="">Yıl</option></select>
+  </div>
   <div class="rate"><span>Puan:</span><div id="stars" class="stars"></div><b><span id="rv">4</span>/5</b></div>
   <textarea id="note" placeholder="Ne yedim, nasıldı? (isteğe bağlı)" maxlength="400"></textarea>
   <label class="chk"><input type="checkbox" id="rec" checked> Tavsiye ederim</label>
@@ -86,7 +102,15 @@ button:disabled{opacity:.6;cursor:wait}
 <div class="bar">
   <button data-f="all" class="act">Hepsi</button>
   <button data-f="rec">Tavsiye ettiklerim</button>
+  <button data-f="ucuz">⭐ Uygun ve güzel</button>
+  <button data-f="deger">💎 Pahalı ama değer</button>
   <span class="sp"></span>
+  <select id="levelf" style="width:auto">
+    <option value="">Tüm fiyatlar</option>
+    <option value="uygun">🟢 Uygun</option>
+    <option value="orta">🟡 Orta</option>
+    <option value="pahali">🔴 Pahalı</option>
+  </select>
   <select id="sort" style="width:auto">
     <option value="new">En yeni</option>
     <option value="top">En yüksek puan</option>
@@ -131,6 +155,11 @@ button:disabled{opacity:.6;cursor:wait}
     })(i);}
     return w;
   }
+  var LEVELS={uygun:"🟢 Uygun",orta:"🟡 Orta",pahali:"🔴 Pahalı"};
+  var MONTHS=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+  MONTHS.forEach(function(n,i){ $("vm").add(new Option(n,("0"+(i+1)).slice(-2))); });
+  for(var y=new Date().getFullYear(),k=0;k<15;k++) $("vy").add(new Option(String(y-k),String(y-k)));
+  function visitText(v){ var p=/^(\d{4})(?:-(0[1-9]|1[0-2]))?$/.exec(v||""); return p?(p[2]?MONTHS[p[2]-1]+" ":"")+p[1]:""; }
   function drawStars(){
     var h=$("stars"); h.innerHTML="";
     h.appendChild(starsNode(rating,function(v){ rating=v; drawStars(); }));
@@ -208,6 +237,7 @@ button:disabled{opacity:.6;cursor:wait}
 
   $("f").onsubmit=function(e){
     e.preventDefault();
+    if($("vm").value&&!$("vy").value){ fail("Ay seçtiysen yılı da seç (ya da ayı boş bırak)"); return; }
     var btn=$("add"); btn.disabled=true;
     var file=$("photo").files[0];
     var up=file?resize(file).then(upload):Promise.resolve("");
@@ -216,7 +246,7 @@ button:disabled{opacity:.6;cursor:wait}
       var d={
         name:$("name").value.trim(), place:$("place").value.trim(), kind:$("kind").value.trim(),
         city:$("city").value.trim(), price:$("price").value.trim(), map:$("maplink").value.trim(), note:$("note").value.trim(), rating:rating, rec:$("rec").checked,
-        photo:pid, ts:Date.now()
+        photo:pid, ts:Date.now(), visit:$("vy").value?$("vy").value+($("vm").value?"-"+$("vm").value:""):"", level:document.querySelector("input[name=level]:checked").value
       };
       if(editId){
         var old=items.filter(function(i){return i.id===editId})[0]||{};
@@ -232,11 +262,15 @@ button:disabled{opacity:.6;cursor:wait}
 
   document.querySelectorAll(".bar button[data-f]").forEach(function(b){
     b.onclick=function(){
-      filter=b.getAttribute("data-f");
+      filter=b.getAttribute("data-f"); if(filter==="ucuz"||filter==="deger") $("levelf").value="";
       document.querySelectorAll(".bar button[data-f]").forEach(function(x){x.classList.toggle("act",x===b)});
       render();
     };
   });
+  $("levelf").onchange=function(){
+    if(filter==="ucuz"||filter==="deger") document.querySelector('.bar button[data-f="all"]').onclick();
+    else render();
+  };
   $("sort").onchange=render;
   $("cityf").onchange=render;
   $("cancel").onclick=function(){ editId=null; $("f").reset(); rating=8; drawStars(); $("rec").checked=true; $("add").textContent="Ekle"; $("editing").hidden=true; this.hidden=true; };
@@ -245,7 +279,9 @@ button:disabled{opacity:.6;cursor:wait}
 
   function visible(){
     var cf=$("cityf").value;
-    var l=items.filter(function(x){return (filter==="all"||x.rec)&&(!cf||(x.city||x.place)===cf);});
+    var l=items.filter(function(x){var good=(x.rating|0)>=8, lf=$("levelf").value;
+      var ok=filter==="all"||(filter==="rec"&&x.rec)||(filter==="ucuz"&&x.level==="uygun"&&good)||(filter==="deger"&&x.level==="pahali"&&good);
+      return ok&&(!lf||x.level===lf)&&(!cf||(x.city||x.place)===cf);});
     l=l.slice().sort(function(a,b){
       if($("sort").value==="top"&&b.rating!==a.rating) return b.rating-a.rating;
       return (b.ts||0)-(a.ts||0);
@@ -262,7 +298,7 @@ button:disabled{opacity:.6;cursor:wait}
     cs.value=cur;
     var box=$("list"); box.innerHTML="";
     var l=visible();
-    if(!l.length){ box.appendChild(el("div","empty",canWrite?"Henüz kayıt yok. Yukarıdan ilk restoranını ekle.":"Henüz kayıt yok.")); return; }
+    if(!l.length){ if(items.length){ box.appendChild(el("div","empty","Bu filtreye uyan yer yok.")); return; } box.appendChild(el("div","empty",canWrite?"Henüz kayıt yok. Yukarıdan ilk restoranını ekle.":"Henüz kayıt yok.")); return; }
     l.forEach(function(x){
       var c=el("div","item");
       if(PHOTO.test(x.photo||"")){
@@ -280,7 +316,13 @@ button:disabled{opacity:.6;cursor:wait}
       if(meta) c.appendChild(el("div","meta",meta));
       if(x.note) c.appendChild(el("p","note",x.note));
       if(x.rec) c.appendChild(el("span","tag","Tavsiye ederim"));
-      if(x.price) c.appendChild(el("span","meta",x.price));
+      if(x.price||LEVELS[x.level]||visitText(x.visit)){
+        var pr=el("div","pr");
+        if(LEVELS[x.level]) pr.appendChild(el("span","tag "+x.level,LEVELS[x.level]));
+        if(x.price) pr.appendChild(el("span","meta","💰 "+x.price+(/₺|tl/i.test(x.price)?"":" ₺")+" · "+(visitText(x.visit)?visitText(x.visit)+" fiyatı":"gittiği zamanki fiyat")));
+        else if(visitText(x.visit)) pr.appendChild(el("span","meta","📅 "+visitText(x.visit)));
+        c.appendChild(pr);
+      }
       var acts=el("div","acts");
       var a=el("a","","📍 Haritada aç");
       a.href=/^https:\/\//.test(x.map||"")?x.map:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent((x.name||"")+" "+(x.place||""));
@@ -290,7 +332,7 @@ button:disabled{opacity:.6;cursor:wait}
         var ed=el("button","del","Düzenle");
         ed.onclick=function(){
           editId=x.id; $("name").value=x.name||""; $("city").value=x.city||""; $("place").value=x.place||""; $("kind").value=x.kind||"";
-          $("price").value=x.price||""; $("maplink").value=x.map||""; $("note").value=x.note||""; $("rec").checked=!!x.rec;
+          $("price").value=x.price||""; $("maplink").value=x.map||""; $("note").value=x.note||""; $("rec").checked=!!x.rec; var vp=(x.visit||"").split("-"); $("vy").value=vp[0]||""; $("vm").value=vp[1]||""; document.querySelector('input[name=level][value="'+(LEVELS[x.level]?x.level:"")+'"]').checked=true;
           rating=Math.max(1,Math.min(10,x.rating|0))||8; drawStars();
           $("add").textContent="Kaydet"; $("cancel").hidden=false;
           $("editing").hidden=false; $("editing").textContent="Düzenleniyor: "+(x.name||"")+" — Kaydet’e basınca bu kayıt güncellenir, yeni kayıt eklenmez."; $("f").scrollIntoView({behavior:"smooth"});
