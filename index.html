@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bi Tadına Bak</title>
+<style>
+:root{--bg:#faf6f0;--card:#fff;--ink:#2b2118;--muted:#7a6a5a;--accent:#c4501f;--line:#e6dccf;--star:#e8a317;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1612;--card:#262019;--ink:#f3eadf;--muted:#a8998a;--accent:#ee7b4a;--line:#3a3128;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1612;--card:#262019;--ink:#f3eadf;--muted:#a8998a;--accent:#ee7b4a;--line:#3a3128;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.5}
+main{max-width:720px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:2rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 20px;font-family:system-ui,sans-serif;font-size:.95rem}
+form,.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+form{display:grid;gap:10px;margin-bottom:24px;font-family:system-ui,sans-serif}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input,textarea,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{resize:vertical;min-height:64px}
+label.chk{display:flex;gap:8px;align-items:center}
+label.chk input{width:auto}
+button{font:inherit;font-family:system-ui,sans-serif;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+button:disabled{opacity:.6;cursor:wait}
+.rate{display:flex;gap:10px;align-items:center}
+.stars{display:inline-flex;gap:2px;font-size:1.7rem;line-height:1}
+.st{position:relative;display:inline-block}
+.st .bg{color:var(--line)}
+.st .fg{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:var(--star)}
+.hz{position:absolute;top:0;bottom:0;width:50%;cursor:pointer}
+.hz.l{left:0}
+.hz.r{right:0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;font-family:system-ui,sans-serif}
+.bar .sp{flex:1}
+.bar button.act{background:var(--accent);color:#fff;border-color:var(--accent)}
+.item{margin-bottom:12px;overflow:hidden}
+.item img{cursor:zoom-in;display:block;width:calc(100% + 32px);max-height:240px;object-fit:cover;margin:-16px -16px 12px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.name{font-size:1.2rem;font-weight:700}
+.meta{color:var(--muted);font-family:system-ui,sans-serif;font-size:.88rem}
+.s{color:var(--star);letter-spacing:2px;white-space:nowrap}
+.tag{display:inline-block;margin:6px 6px 0 0;font-family:system-ui,sans-serif;font-size:.8rem;padding:2px 10px;border-radius:99px;background:var(--accent);color:#fff}
+.note{margin:8px 0 0}
+.acts{margin-top:8px;display:flex;gap:10px;align-items:center;font-family:system-ui,sans-serif;font-size:.85rem}
+.acts a{color:var(--accent)}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:8px}
+.del{margin-left:auto;font-size:.8rem;padding:2px 8px}
+.empty,.info{text-align:center;color:var(--muted);padding:14px 0;font-family:system-ui,sans-serif;font-size:.9rem}
+.admin{margin-top:32px;text-align:center;font-family:system-ui,sans-serif}
+.admin button{font-size:.8rem}
+.admin form{margin-top:10px;text-align:left}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>🍽️ Lezzetler</h1>
+<p class="sub">Gittiğim yerler, puanlarım ve tavsiyelerim.</p>
+<div id="info" class="info"></div>
+
+<form id="f" hidden>
+  <div id="editing" class="info" hidden></div>
+  <input id="name" placeholder="Restoran adı" required maxlength="80">
+  <input id="city" placeholder="Şehir (örn. İzmir)" maxlength="40">
+  <div class="row">
+    <input id="place" placeholder="Semt" maxlength="60">
+    <input id="kind" placeholder="Mutfak (kebap, deniz ürünleri…)" maxlength="40">
+  </div>
+  <div class="row">
+    <input id="price" placeholder="Fiyat aralığı (örn. 300–500 ₺)" maxlength="30">
+    <input id="photo" type="file" accept="image/*">
+  </div>
+  <input id="maplink" type="url" placeholder="Google Haritalar linki (konum)" maxlength="300">
+  <div class="rate"><span>Puan:</span><div id="stars" class="stars"></div><b><span id="rv">4</span>/5</b></div>
+  <textarea id="note" placeholder="Ne yedim, nasıldı? (isteğe bağlı)" maxlength="400"></textarea>
+  <label class="chk"><input type="checkbox" id="rec" checked> Tavsiye ederim</label>
+  <button class="primary" type="submit" id="add">Ekle</button>
+  <button type="button" id="cancel" hidden>Vazgeç</button>
+</form>
+
+<div class="bar">
+  <button data-f="all" class="act">Hepsi</button>
+  <button data-f="rec">Tavsiye ettiklerim</button>
+  <span class="sp"></span>
+  <select id="sort" style="width:auto">
+    <option value="new">En yeni</option>
+    <option value="top">En yüksek puan</option>
+  </select>
+  <select id="cityf" style="width:auto"><option value="">Tüm şehirler</option></select>
+  <button id="copy">Listeyi kopyala</button>
+</div>
+
+<div id="list"></div>
+
+<div class="admin">
+  <button type="button" id="loginbtn">Yönetici girişi</button>
+  <form id="login" hidden>
+    <input id="token" type="password" placeholder="GitHub erişim anahtarı (token)" autocomplete="off" required>
+    <button class="primary" type="submit">Giriş yap</button>
+  </form>
+</div>
+</main>
+<div id="lb"><img id="lbi" alt=""></div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var editId=null, items=[], rating=8, filter="all", store=null, canWrite=false;
+
+  function fail(msg,err){ var i=$("info"); i.textContent=msg+(err&&(err.code||err.message)?" ("+(err.code||err.message)+")":""); i.scrollIntoView({behavior:"smooth"}); }
+  function el(tag,cls,txt){var n=document.createElement(tag); if(cls)n.className=cls; if(txt!==undefined)n.textContent=txt; return n;}
+
+  // yıldızlar
+  function fmt(r){ return String(r/2).replace(".",","); }
+  function starsNode(r,pick){
+    var w=el("span","stars");
+    for(var i=1;i<=5;i++){(function(i){
+      var s=el("span","st"); s.appendChild(el("span","bg","★"));
+      var fg=el("span","fg","★"); fg.style.width=(r>=2*i?100:(r===2*i-1?50:0))+"%"; s.appendChild(fg);
+      if(pick){
+        var a=el("span","hz l"); a.onclick=function(){pick(2*i-1);};
+        var b=el("span","hz r"); b.onclick=function(){pick(2*i);};
+        s.appendChild(a); s.appendChild(b);
+      }
+      w.appendChild(s);
+    })(i);}
+    return w;
+  }
+  function drawStars(){
+    var h=$("stars"); h.innerHTML="";
+    h.appendChild(starsNode(rating,function(v){ rating=v; drawStars(); }));
+    $("rv").textContent=fmt(rating);
+  }
+  drawStars();
+
+  // depolama: kayıtlar depodaki data.json dosyasında, fotoğraflar images/ klasöründe
+  // Adres kullaniciadi.github.io/depo ise kendiliğinden bulunur. Özel alan adı kullanılırsa buraya elle yaz.
+  var CONFIG={owner:"",repo:""};
+  var host=location.hostname, m=host.match(/^([^.]+)\.github\.io$/i);
+  var OWNER=CONFIG.owner||(m?m[1]:"");
+  var REPO=CONFIG.repo||(m?(location.pathname.split("/")[1]||host):"");
+  if(/\.html$/i.test(REPO)) REPO=host;
+  var KEY="tadinabak-token:"+OWNER+"/"+REPO, token="";
+  var PHOTO=/^images\/[\w-]+\.jpg$/;
+
+  function api(path,opt){
+    opt=opt||{};
+    var h={"Accept":"application/vnd.github+json"};
+    if(token) h.Authorization="Bearer "+token;
+    return fetch("https://api.github.com/repos/"+OWNER+"/"+REPO+path,{method:opt.method||"GET",headers:h,cache:"no-store",body:opt.body?JSON.stringify(opt.body):undefined})
+      .then(function(r){
+        if(!r.ok){ var e=new Error("GitHub hatası "+r.status); e.status=r.status; throw e; }
+        return r.json();
+      });
+  }
+  function enc(text){ var b=new TextEncoder().encode(text), s=""; for(var i=0;i<b.length;i++) s+=String.fromCharCode(b[i]); return btoa(s); }
+  function dec(b64){ var s=atob(b64.replace(/\s/g,"")); return new TextDecoder().decode(Uint8Array.from(s,function(c){return c.charCodeAt(0);})); }
+
+  function readRepo(){
+    return api("/contents/data.json").then(function(f){ return {arr:JSON.parse(dec(f.content)||"[]"),sha:f.sha}; });
+  }
+  // her yazmadan önce güncel dosyayı okur; çakışma olursa bir kez daha dener
+  function change(fn,retried){
+    return readRepo().then(function(cur){
+      var arr=fn(cur.arr);
+      return api("/contents/data.json",{method:"PUT",body:{message:"Liste güncellendi",content:enc(JSON.stringify(arr,null,2)),sha:cur.sha}})
+        .then(function(){ items=arr; render(); });
+    }).catch(function(e){
+      if(e.status===409&&!retried) return change(fn,true);
+      throw e;
+    });
+  }
+  function dropPhoto(path){
+    if(!PHOTO.test(path||"")) return Promise.resolve();
+    return api("/contents/"+path).then(function(f){
+      return api("/contents/"+path,{method:"DELETE",body:{message:"Fotoğraf silindi",sha:f.sha}});
+    }).catch(function(){});
+  }
+  function upload(blob){
+    return new Promise(function(ok,no){ var r=new FileReader(); r.onload=function(){ok(r.result.split(",")[1]);}; r.onerror=no; r.readAsDataURL(blob); })
+      .then(function(b64){
+        var path="images/"+Date.now()+".jpg";
+        return api("/contents/"+path,{method:"PUT",body:{message:"Fotoğraf eklendi",content:b64}}).then(function(){return path;});
+      });
+  }
+  store={
+    add:function(o){ o.id=String(Date.now()); return change(function(a){ return [o].concat(a); }); },
+    upd:function(id,d){ return change(function(a){ return a.map(function(x){ return x.id===id?Object.assign({id:id},d):x; }); }); },
+    del:function(id){
+      var old=items.filter(function(i){return i.id===id})[0]||{};
+      return change(function(a){ return a.filter(function(x){return x.id!==id;}); }).then(function(){ return dropPhoto(old.photo); });
+    }
+  };
+
+  function resize(file){
+    return createImageBitmap(file).then(function(bm){
+      var m=1000,r=Math.min(1,m/Math.max(bm.width,bm.height));
+      var c=document.createElement("canvas"); c.width=Math.round(bm.width*r); c.height=Math.round(bm.height*r);
+      c.getContext("2d").drawImage(bm,0,0,c.width,c.height);
+      return new Promise(function(ok){c.toBlob(ok,"image/jpeg",0.8);});
+    });
+  }
+
+  $("f").onsubmit=function(e){
+    e.preventDefault();
+    var btn=$("add"); btn.disabled=true;
+    var file=$("photo").files[0];
+    var up=file?resize(file).then(upload):Promise.resolve("");
+    var oldPhoto=editId?(items.filter(function(i){return i.id===editId})[0]||{}).photo:"";
+    up.then(function(pid){
+      var d={
+        name:$("name").value.trim(), place:$("place").value.trim(), kind:$("kind").value.trim(),
+        city:$("city").value.trim(), price:$("price").value.trim(), map:$("maplink").value.trim(), note:$("note").value.trim(), rating:rating, rec:$("rec").checked,
+        photo:pid, ts:Date.now()
+      };
+      if(editId){
+        var old=items.filter(function(i){return i.id===editId})[0]||{};
+        d.ts=old.ts||d.ts; if(!pid) d.photo=old.photo||"";
+        return store.upd(editId,d).then(function(){ if(pid) return dropPhoto(oldPhoto); });
+      }
+      return store.add(d);
+    }).then(function(){
+      $("info").textContent="Kaydedildi ✓ Ziyaretçiler 1-2 dakika içinde görür."; $("f").reset(); rating=8; drawStars(); $("rec").checked=true; editId=null; $("add").textContent="Ekle"; $("cancel").hidden=true; $("editing").hidden=true;
+    }).catch(function(err){ fail("Kaydedilemedi",err); })
+    .then(function(){btn.disabled=false;});
+  };
+
+  document.querySelectorAll(".bar button[data-f]").forEach(function(b){
+    b.onclick=function(){
+      filter=b.getAttribute("data-f");
+      document.querySelectorAll(".bar button[data-f]").forEach(function(x){x.classList.toggle("act",x===b)});
+      render();
+    };
+  });
+  $("sort").onchange=render;
+  $("cityf").onchange=render;
+  $("cancel").onclick=function(){ editId=null; $("f").reset(); rating=8; drawStars(); $("rec").checked=true; $("add").textContent="Ekle"; $("editing").hidden=true; this.hidden=true; };
+  $("lb").onclick=function(){this.classList.remove("on");};
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") $("lb").classList.remove("on"); });
+
+  function visible(){
+    var cf=$("cityf").value;
+    var l=items.filter(function(x){return (filter==="all"||x.rec)&&(!cf||(x.city||x.place)===cf);});
+    l=l.slice().sort(function(a,b){
+      if($("sort").value==="top"&&b.rating!==a.rating) return b.rating-a.rating;
+      return (b.ts||0)-(a.ts||0);
+    });
+    return l;
+  }
+
+  function render(){
+    var cs=$("cityf"), cur=cs.value, set={};
+    items.forEach(function(x){var c=x.city||x.place; if(c) set[c]=1;});
+    cs.innerHTML="";
+    var o0=document.createElement("option"); o0.value=""; o0.textContent="Tüm şehirler"; cs.appendChild(o0);
+    Object.keys(set).sort().forEach(function(c){var o=document.createElement("option"); o.value=c; o.textContent=c; cs.appendChild(o);});
+    cs.value=cur;
+    var box=$("list"); box.innerHTML="";
+    var l=visible();
+    if(!l.length){ box.appendChild(el("div","empty",canWrite?"Henüz kayıt yok. Yukarıdan ilk restoranını ekle.":"Henüz kayıt yok.")); return; }
+    l.forEach(function(x){
+      var c=el("div","item");
+      if(PHOTO.test(x.photo||"")){
+        var im=document.createElement("img"); im.src=x.photo; im.onerror=(function(img,p){return function(){ img.onerror=null; if(OWNER) img.src="https://raw.githubusercontent.com/"+OWNER+"/"+REPO+"/HEAD/"+p; };})(im,x.photo); im.alt=x.name||""; im.loading="lazy";
+        im.onclick=function(){ $("lbi").src=im.src; $("lb").classList.add("on"); };
+        c.appendChild(im);
+      }
+      var top=el("div","top");
+      top.appendChild(el("span","name",x.name||""));
+      var r=Math.max(0,Math.min(10,x.rating|0));
+      var rs=el("span","s"); var sn=starsNode(r); sn.style.fontSize="1.05rem"; rs.appendChild(sn);
+      rs.appendChild(document.createTextNode(" "+fmt(r)+"/5")); top.appendChild(rs);
+      c.appendChild(top);
+      var meta=[x.city,x.place,x.kind].filter(Boolean).join(" · ");
+      if(meta) c.appendChild(el("div","meta",meta));
+      if(x.note) c.appendChild(el("p","note",x.note));
+      if(x.rec) c.appendChild(el("span","tag","Tavsiye ederim"));
+      if(x.price) c.appendChild(el("span","meta",x.price));
+      var acts=el("div","acts");
+      var a=el("a","","📍 Haritada aç");
+      a.href=/^https:\/\//.test(x.map||"")?x.map:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent((x.name||"")+" "+(x.place||""));
+      a.target="_blank"; a.rel="noopener";
+      acts.appendChild(a);
+      if(canWrite){
+        var ed=el("button","del","Düzenle");
+        ed.onclick=function(){
+          editId=x.id; $("name").value=x.name||""; $("city").value=x.city||""; $("place").value=x.place||""; $("kind").value=x.kind||"";
+          $("price").value=x.price||""; $("maplink").value=x.map||""; $("note").value=x.note||""; $("rec").checked=!!x.rec;
+          rating=Math.max(1,Math.min(10,x.rating|0))||8; drawStars();
+          $("add").textContent="Kaydet"; $("cancel").hidden=false;
+          $("editing").hidden=false; $("editing").textContent="Düzenleniyor: "+(x.name||"")+" — Kaydet’e basınca bu kayıt güncellenir, yeni kayıt eklenmez."; $("f").scrollIntoView({behavior:"smooth"});
+        };
+        acts.appendChild(ed);
+        var d=el("button","del","Sil"); d.style.marginLeft="0";
+        d.onclick=function(){
+          if(d.getAttribute("data-s")!=="1"){
+            d.setAttribute("data-s","1"); d.textContent="Emin misin? Sil";
+            setTimeout(function(){ d.removeAttribute("data-s"); d.textContent="Sil"; },4000);
+            return;
+          }
+          store.del(x.id).catch(function(err){ d.textContent="Silinemedi"+(err&&(err.code||err.message)?": "+(err.code||err.message):""); fail("Silinemedi",err); });
+        };
+        acts.appendChild(d);
+      }
+      c.appendChild(acts);
+      box.appendChild(c);
+    });
+  }
+
+  $("copy").onclick=function(){
+    var txt=visible().map(function(x){
+      return x.name+" — "+fmt(x.rating)+"/5"+(x.price?" "+x.price:"")+(x.place?" ("+x.place+")":"")+(x.rec?" ✓ tavsiye":"")+(x.note?"\n  "+x.note:"");
+    }).join("\n");
+    if(!txt) return;
+    var done=function(){ $("copy").textContent="Kopyalandı ✓"; setTimeout(function(){$("copy").textContent="Listeyi kopyala"},1500); };
+    try{ navigator.clipboard.writeText(txt).then(done,function(){}); }catch(e){}
+  };
+
+  function setAdmin(on){
+    canWrite=on;
+    $("f").hidden=!on;
+    $("loginbtn").textContent=on?"Çıkış yap":"Yönetici girişi";
+    $("login").hidden=true;
+    render();
+  }
+  function loadPublic(){
+    return fetch("data.json?t="+Date.now(),{cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(a){ items=a; render(); })
+      .catch(function(err){ fail("Liste okunamadı",err); });
+  }
+  function signIn(t){
+    token=t;
+    return api("").then(function(repo){
+      if(!(repo.permissions&&repo.permissions.push)) throw new Error("yazma izni yok");
+      return readRepo();
+    }).then(function(cur){
+      items=cur.arr;
+      try{localStorage.setItem(KEY,t);}catch(e){}
+      $("info").textContent=""; setAdmin(true);
+    }).catch(function(err){
+      token="";
+      if(err.status===401){ try{localStorage.removeItem(KEY);}catch(e){} }
+      fail("Giriş yapılamadı",err);
+    });
+  }
+  $("loginbtn").onclick=function(){
+    if(canWrite){ token=""; try{localStorage.removeItem(KEY);}catch(e){} $("cancel").onclick.call($("cancel")); $("info").textContent=""; setAdmin(false); return; }
+    if(!OWNER){ fail("Giriş yalnızca GitHub Pages adresinde çalışır"); return; }
+    $("login").hidden=!$("login").hidden;
+  };
+  $("login").onsubmit=function(e){
+    e.preventDefault();
+    var t=$("token").value.trim(); $("token").value="";
+    signIn(t);
+  };
+
+  render();
+  loadPublic().then(function(){
+    var saved=""; try{saved=localStorage.getItem(KEY)||"";}catch(e){}
+    if(saved&&OWNER) return signIn(saved);
+  });
+})();
+</script>
+</body>
+</html>
