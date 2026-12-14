@@ -328,18 +328,20 @@
     "id": "yf21ega0clmbyx5dk8bd"
   },
   {
-    "city": "Afyon",
-    "kind": "Lokum",
-    "map": "https://share.google/KSJEiPixdM0fTSJZY",
+    "id": "txvzmzd4btrcs25axatc",
     "name": "Aftat",
-    "note": "Görselde vişneli ekmek kadayifi var ama ben reçilimsi bir tad olduğu için pek yiyemedim kaymagini tattım o iyiydi fakat yine de buradaki lokumları almanızı öneririm çeşit çok deneyerek alabilirsiniz. Ekmek kadayifini arkadaşlarım beğendi onun için de gidebilirsiniz",
-    "photo": "images/txvzmzd4btrcs25axatc.jpg",
     "place": "Merkez",
+    "kind": "Lokum",
+    "city": "Afyon",
     "price": "250-1000",
+    "map": "https://share.google/KSJEiPixdM0fTSJZY",
+    "note": "Görselde vişneli ekmek kadayifi var ama ben reçilimsi bir tad olduğu için pek yiyemedim kaymagini tattım o iyiydi fakat yine de buradaki lokumları almanızı öneririm çeşit çok deneyerek alabilirsiniz. Ekmek kadayifini arkadaşlarım beğendi onun için de gidebilirsiniz",
     "rating": 7,
     "rec": true,
+    "photo": "images/txvzmzd4btrcs25axatc.jpg",
     "ts": 1796391741467,
-    "id": "txvzmzd4btrcs25axatc"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "city": "Balıkesir",
