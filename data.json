@@ -72,18 +72,20 @@
     "id": "4ww8dz4bylnp1ka181d7"
   },
   {
-    "city": "Antalya",
-    "kind": "Burdur şiş köfte",
-    "map": "https://share.google/9wGmEaUDuOAbSpU2h",
+    "id": "ohq3d6y7354kxp2my4l2",
     "name": "Şişçi Mücahit",
-    "note": "Antalya'da fazlaca Burdur şiş mekanı var ben burada tercih ettim ve tadı enfesti yancılarıyla birlikte doyurucuydu fiyatını tam hatırlamıyorum fakat servis ve mekan da iyiydi diğer şişçilerin daha iyi olduğu söyleniyor onları da denemek isterim bir gün",
-    "photo": "images/ohq3d6y7354kxp2my4l2.jpg",
     "place": "Konyaaltı",
+    "kind": "Burdur şiş köfte",
+    "city": "Antalya",
     "price": "600-1000",
+    "map": "https://share.google/9wGmEaUDuOAbSpU2h",
+    "note": "Antalya'da fazlaca Burdur şiş mekanı var ben burada tercih ettim ve tadı enfesti yancılarıyla birlikte doyurucuydu fiyatını tam hatırlamıyorum fakat servis ve mekan da iyiydi diğer şişçilerin daha iyi olduğu söyleniyor onları da denemek isterim bir gün",
     "rating": 9,
     "rec": true,
+    "photo": "images/ohq3d6y7354kxp2my4l2.jpg",
     "ts": 1796337023480,
-    "id": "ohq3d6y7354kxp2my4l2"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İstanbul",
