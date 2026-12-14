@@ -202,18 +202,20 @@
     "id": "5o9n77a9boqxcbroquva"
   },
   {
-    "city": "Afyon",
-    "kind": "Sucuk Gömme",
-    "map": "https://share.google/sXrt6r7cq6MarE1oU",
+    "id": "rfsqgirqj1izz79x9jv1",
     "name": "İkram Ali Usta Kasap",
-    "note": "Görüntü güzel gelmeyebilir fotonun kalitesinden dolayı ama bu kasap bütün sucuğu közde pişirip servis ediyor. 2-3 kişi rahat yiyebilir. Afyon’a uğradığınızda denemeniz gereken bir lezzet sucuğu da burdan alabilirsiniz. Haşhaşlı kolonyasi da alınır",
-    "photo": "images/rfsqgirqj1izz79x9jv1.jpg",
     "place": "Merkez",
+    "kind": "Sucuk Gömme",
+    "city": "Afyon",
     "price": "700-1000",
+    "map": "https://share.google/sXrt6r7cq6MarE1oU",
+    "note": "Görüntü güzel gelmeyebilir fotonun kalitesinden dolayı ama bu kasap bütün sucuğu közde pişirip servis ediyor. 2-3 kişi rahat yiyebilir. Afyon’a uğradığınızda denemeniz gereken bir lezzet sucuğu da burdan alabilirsiniz. Haşhaşlı kolonyasi da alınır",
     "rating": 7,
     "rec": true,
+    "photo": "images/rfsqgirqj1izz79x9jv1.jpg",
     "ts": 1796378945262,
-    "id": "rfsqgirqj1izz79x9jv1"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İstanbul",
