@@ -382,18 +382,20 @@
     "level": "orta"
   },
   {
-    "city": "İzmir",
-    "kind": "Döner",
-    "map": "https://share.google/wth36BDtGKUONM8E3",
+    "id": "1hwdws3ti4j2nkn9rpmf",
     "name": "Dönerci Kenan Opsar",
-    "note": "İzmir’deki fp olarak en iyi dönerci Vedat ile yarışır ama fiyat olarak çok ucuz kalıyor ve doyurucu sadece uzun sıra bekliyorsunuz çok yoğun onu bilerek gidin",
-    "photo": "images/1hwdws3ti4j2nkn9rpmf.jpg",
     "place": "Karabağlar",
+    "kind": "Döner",
+    "city": "İzmir",
     "price": "400-600",
+    "map": "https://share.google/wth36BDtGKUONM8E3",
+    "note": "İzmir’deki fp olarak en iyi dönerci Vedat ile yarışır ama fiyat olarak çok ucuz kalıyor ve doyurucu sadece uzun sıra bekliyorsunuz çok yoğun onu bilerek gidin",
     "rating": 10,
     "rec": true,
+    "photo": "images/1hwdws3ti4j2nkn9rpmf.jpg",
     "ts": 1796389194822,
-    "id": "1hwdws3ti4j2nkn9rpmf"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "city": "İzmir",
