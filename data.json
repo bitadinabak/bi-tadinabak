@@ -366,18 +366,20 @@
     "level": "orta"
   },
   {
-    "city": "İzmir",
-    "kind": "Köfte",
-    "map": "https://share.google/cgh92LQYwqJF8CMUR",
+    "id": "p6iu7682npqri395npv9",
     "name": "Köfteci Mehmet Irmak",
-    "note": "Kemeraltı’ndaki en iyi köftecilerden biri görseldeki ırmak köfte diye geçiyor ama normal ızgara köftesi de güzeldi denenir",
-    "photo": "images/p6iu7682npqri395npv9.jpg",
     "place": "Konak",
+    "kind": "Köfte",
+    "city": "İzmir",
     "price": "450-700",
+    "map": "https://share.google/cgh92LQYwqJF8CMUR",
+    "note": "Kemeraltı’ndaki en iyi köftecilerden biri görseldeki ırmak köfte diye geçiyor ama normal ızgara köftesi de güzeldi denenir",
     "rating": 8,
     "rec": true,
+    "photo": "images/p6iu7682npqri395npv9.jpg",
     "ts": 1796388354430,
-    "id": "p6iu7682npqri395npv9"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İzmir",
