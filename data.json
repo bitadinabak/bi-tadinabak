@@ -398,18 +398,20 @@
     "level": "uygun"
   },
   {
-    "city": "İzmir",
-    "kind": "Dondurma",
-    "map": "https://share.google/Y6qb477h3DTs5Qlln",
+    "id": "wmlusz9xa156hta5hv4i",
     "name": "Da Franco Gelato",
-    "note": "Kesinlikle yediğim en iyi dondurma sahibi İtalyan ve çevredeki esnaftan topladığı meyvelerle yapıyor dondurmasını tek eksisi fiyatının çok yüksek olması. Görseldeki spagetti dondurma fiyatı pahalıydı diye hatırlıyorum denemek isteyen bakabilir.",
-    "photo": "images/wmlusz9xa156hta5hv4i.jpg",
     "place": "Alaçatı",
+    "kind": "Dondurma",
+    "city": "İzmir",
     "price": "200-400",
+    "map": "https://share.google/Y6qb477h3DTs5Qlln",
+    "note": "Kesinlikle yediğim en iyi dondurma sahibi İtalyan ve çevredeki esnaftan topladığı meyvelerle yapıyor dondurmasını tek eksisi fiyatının çok yüksek olması. Görseldeki spagetti dondurma fiyatı pahalıydı diye hatırlıyorum denemek isteyen bakabilir.",
     "rating": 10,
     "rec": true,
+    "photo": "images/wmlusz9xa156hta5hv4i.jpg",
     "ts": 1796389461431,
-    "id": "wmlusz9xa156hta5hv4i"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "id": "hrovcc5ntwatqzqmp036",
