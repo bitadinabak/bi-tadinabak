@@ -364,18 +364,20 @@
     "level": "uygun"
   },
   {
-    "city": "Balıkesir",
-    "kind": "Tost",
-    "map": "https://share.google/yL3ldBn4Fu9qtGua6",
+    "id": "vwjb0mi1oagxxhh8sc1i",
     "name": "Düzdağ Tost",
-    "note": "İzmir-İstanbul otobanına yakın olan bu dükkanda mihaliç peyniriyle hazırlanan tost benim favori tostum. Ayranı da bir o kadar lezzetli yolunuz düşerse denemelisiniz",
-    "photo": "images/vwjb0mi1oagxxhh8sc1i.jpg",
     "place": "Susurluk",
+    "kind": "Tost",
+    "city": "Balıkesir",
     "price": "250-400",
+    "map": "https://share.google/yL3ldBn4Fu9qtGua6",
+    "note": "İzmir-İstanbul otobanına yakın olan bu dükkanda mihaliç peyniriyle hazırlanan tost benim favori tostum. Ayranı da bir o kadar lezzetli yolunuz düşerse denemelisiniz",
     "rating": 8,
     "rec": true,
+    "photo": "images/vwjb0mi1oagxxhh8sc1i.jpg",
     "ts": 1796397232777,
-    "id": "vwjb0mi1oagxxhh8sc1i"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "city": "İstanbul",
