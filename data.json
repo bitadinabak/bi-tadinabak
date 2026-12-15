@@ -588,17 +588,19 @@
     "level": "pahali"
   },
   {
-    "city": "İzmir",
-    "kind": "Balık",
-    "map": "https://share.google/HAcay9DFJ7vIEAokK",
+    "id": "x1lud4pumukzux5bw2sb",
     "name": "Limni Balıkçısı",
-    "note": "Sahiplerinin Yunan asıllı olduğu bu restoranda mezgit ekmek denemiştim tadı iyiydi ve burdaki salataları ve mezeleri de çok beğenmiştim tekrar gideceğim buraya diğer lezzetleri de denemek istiyorum",
-    "photo": "images/x1lud4pumukzux5bw2sb.jpg",
     "place": "Eski Foça",
+    "kind": "Balık",
+    "city": "İzmir",
     "price": "300-1000",
+    "map": "https://share.google/HAcay9DFJ7vIEAokK",
+    "note": "Sahiplerinin Yunan asıllı olduğu bu restoranda mezgit ekmek denemiştim tadı iyiydi ve burdaki salataları ve mezeleri de çok beğenmiştim tekrar gideceğim buraya diğer lezzetleri de denemek istiyorum",
     "rating": 9,
     "rec": true,
+    "photo": "images/x1lud4pumukzux5bw2sb.jpg",
     "ts": 1796412656726,
-    "id": "x1lud4pumukzux5bw2sb"
+    "visit": "",
+    "level": "orta"
   }
 ]
