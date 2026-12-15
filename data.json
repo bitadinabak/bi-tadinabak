@@ -1,5 +1,21 @@
 [
   {
+    "name": "Karamel Dondurma",
+    "place": "Buca",
+    "kind": "Dondurma",
+    "city": "İzmir",
+    "price": "100-200",
+    "map": "https://share.google/CYjiB3HgJNEiWWIth",
+    "note": "Buca'da canın dondurma çekerse kesin burayı dene. Her çeşidi arkada kendileri üretiyorlar ve hizmet iyi fiyatı da uygun",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797343153285.jpg",
+    "ts": 1797343155397,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797343155397"
+  },
+  {
     "name": "Nazmi Usta",
     "place": "Eski Foça",
     "kind": "Dondurma",
