@@ -160,18 +160,20 @@
     "level": "uygun"
   },
   {
-    "city": "İzmir",
-    "kind": "Pide",
-    "map": "https://share.google/6kcNiUsBkamIdlYoy",
+    "id": "sgzi2yqctsaifqj401uw",
     "name": "Numan Pide",
-    "note": "Kemeraltı'ndaki bu dükkan İzmir'deki en iyi pideci kesinlikle. Üçleme ve Kuşkaş yeme fırsatım oldu ikisini de çok beğendim tavsiyedir. İkram olarak salata geliyor. 2 adet dükkanları var eskisinde yedim fakat oldukça kalabalık yer beklemeniz gerekebilir.",
-    "photo": "images/sgzi2yqctsaifqj401uw.jpg",
     "place": "Konak",
+    "kind": "Pide",
+    "city": "İzmir",
     "price": "350-550",
+    "map": "https://share.google/6kcNiUsBkamIdlYoy",
+    "note": "Kemeraltı'ndaki bu dükkan İzmir'deki en iyi pideci kesinlikle. Üçleme ve Kuşkaş yeme fırsatım oldu ikisini de çok beğendim tavsiyedir. İkram olarak salata geliyor. 2 adet dükkanları var eskisinde yedim fakat oldukça kalabalık yer beklemeniz gerekebilir.",
     "rating": 10,
     "rec": true,
+    "photo": "images/sgzi2yqctsaifqj401uw.jpg",
     "ts": 1796335212427,
-    "id": "sgzi2yqctsaifqj401uw"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "id": "4ww8dz4bylnp1ka181d7",
