@@ -162,18 +162,20 @@
     "id": "7purwblrb7io741ppfp8"
   },
   {
-    "city": "Muğla",
-    "kind": "Yatık Döner",
-    "map": "https://share.google/Djid6c8zSSiI3uB4d",
+    "id": "7701ek3o4zy67b1f3fbt",
     "name": "Cezayir Usta Döner",
-    "note": "Yatik döneri ilk kez burda denedim ve oldukça lezzetliydi yancıları da güzeldi cağ kebabına benzer bir tad Fethiye taraflarında et yemek istediğinizde deneyebileceğiniz bir yer",
-    "photo": "images/7701ek3o4zy67b1f3fbt.jpg",
     "place": "Fethiye",
+    "kind": "Yatık Döner",
+    "city": "Muğla",
     "price": "550-800",
+    "map": "https://share.google/Djid6c8zSSiI3uB4d",
+    "note": "Yatik döneri ilk kez burda denedim ve oldukça lezzetliydi yancıları da güzeldi cağ kebabına benzer bir tad Fethiye taraflarında et yemek istediğinizde deneyebileceğiniz bir yer",
     "rating": 7,
     "rec": true,
+    "photo": "images/7701ek3o4zy67b1f3fbt.jpg",
     "ts": 1796372598679,
-    "id": "7701ek3o4zy67b1f3fbt"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "city": "İzmir",
