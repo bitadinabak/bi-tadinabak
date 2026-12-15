@@ -1,5 +1,21 @@
 [
   {
+    "name": "Cihan Et",
+    "place": "Bornova",
+    "kind": "Et",
+    "city": "İzmir",
+    "price": "1000-3000",
+    "map": "https://share.google/LIMNCxKtdLhvBudw4",
+    "note": "İzmir'de et için gidilecek sayılı yerlerden biri fakat fiyatlar uçuk görselde hamburgerini denemiştik şaşlık ve spagetti dedikleri eti de denenmeli",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797336717125.jpg",
+    "ts": 1797336719569,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797336719569"
+  },
+  {
     "name": "Shell Wİ",
     "place": "Girne",
     "kind": "Balık",
