@@ -246,18 +246,20 @@
     "id": "hhqoxcofj0t7c0rb999f"
   },
   {
-    "city": "İstanbul",
-    "kind": "Tepsi Kadayıfı",
-    "map": "https://share.google/8tDSSRPzul4P0sRVA",
+    "id": "5o9n77a9boqxcbroquva",
     "name": "Küsgetli Ali Usta",
-    "note": "Dükkan normalde Antep’te fakat burada bir pastane- cafe ile birlikte satış yapıyorlar sanırım. Burada ben tepsi katmeri öneriyorum sadece çünkü diğer tatlıların lezzetinden çok emin değilim ama tepsi katmeri kesinlikle deneyimlemeniz gereken bir lezzet",
-    "photo": "images/5o9n77a9boqxcbroquva.jpg",
     "place": "Ataşehir",
+    "kind": "Tepsi Kadayıfı",
+    "city": "İstanbul",
     "price": "200-300",
+    "map": "https://share.google/8tDSSRPzul4P0sRVA",
+    "note": "Dükkan normalde Antep’te fakat burada bir pastane- cafe ile birlikte satış yapıyorlar sanırım. Burada ben tepsi katmeri öneriyorum sadece çünkü diğer tatlıların lezzetinden çok emin değilim ama tepsi katmeri kesinlikle deneyimlemeniz gereken bir lezzet",
     "rating": 8,
     "rec": true,
+    "photo": "images/5o9n77a9boqxcbroquva.jpg",
     "ts": 1796375851955,
-    "id": "5o9n77a9boqxcbroquva"
+    "visit": "",
+    "level": "orta"
   },
   {
     "id": "rfsqgirqj1izz79x9jv1",
