@@ -272,18 +272,20 @@
     "level": "uygun"
   },
   {
-    "city": "İzmir",
-    "kind": "Dondurma",
-    "map": "https://share.google/NJIgzMQfSx16YfhjA",
+    "id": "2j2f6wlfuliz6k6rn70i",
     "name": "Necco Dondurla",
-    "note": "Urla’daki bu dondurmacı İzmir’dekiler arasında en iyilerinden biri. Çeşitlerine göre fiyatları değişiyor. Necco ustamız Afrika’ya kadar gidip vanilyalari kendi getiriyor.",
-    "photo": "images/2j2f6wlfuliz6k6rn70i.jpg",
     "place": "Urla",
+    "kind": "Dondurma",
+    "city": "İzmir",
     "price": "80-180",
+    "map": "https://share.google/NJIgzMQfSx16YfhjA",
+    "note": "Urla’daki bu dondurmacı İzmir’dekiler arasında en iyilerinden biri. Çeşitlerine göre fiyatları değişiyor. Necco ustamız Afrika’ya kadar gidip vanilyalari kendi getiriyor.",
     "rating": 9,
     "rec": true,
+    "photo": "images/2j2f6wlfuliz6k6rn70i.jpg",
     "ts": 1796374794180,
-    "id": "2j2f6wlfuliz6k6rn70i"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "city": "Kıbrıs",
