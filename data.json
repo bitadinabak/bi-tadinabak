@@ -572,18 +572,20 @@
     "level": "orta"
   },
   {
-    "city": "İzmir",
-    "kind": "Döner",
-    "map": "https://share.google/AHS7iQoXSccNrewmA",
+    "id": "vekucqgg9qa2zfw2nxhq",
     "name": "Dönerci Vedat Usta",
-    "note": "Döneri, salatası, lavaşı, ayranı baya iyi ama fiyat inanılmaz pahalı bir et bu kadar etmemeli",
-    "photo": "images/vekucqgg9qa2zfw2nxhq.jpg",
     "place": "Altındağ",
+    "kind": "Döner",
+    "city": "İzmir",
     "price": "600-1500",
+    "map": "https://share.google/AHS7iQoXSccNrewmA",
+    "note": "Döneri, salatası, lavaşı, ayranı baya iyi ama fiyat inanılmaz pahalı bir et bu kadar etmemeli",
     "rating": 8,
     "rec": true,
+    "photo": "images/vekucqgg9qa2zfw2nxhq.jpg",
     "ts": 1796409708221,
-    "id": "vekucqgg9qa2zfw2nxhq"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "city": "İzmir",
