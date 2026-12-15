@@ -1,5 +1,21 @@
 [
   {
+    "name": "Kokoreççi Asım Usta",
+    "place": "Bornova",
+    "kind": "Kokoreç",
+    "city": "İzmir",
+    "price": "400-700",
+    "map": "https://share.google/oUbdYW1JlRNMYl5g0",
+    "note": "Bana kokoreçi sevdiren yer buradır ya birden fazla yeri de var en lezzetlisi çamdibindeki şubesi",
+    "rating": 10,
+    "rec": true,
+    "photo": "images/1797378636980.jpg",
+    "ts": 1797378638628,
+    "visit": "",
+    "level": "",
+    "id": "1797378638628"
+  },
+  {
     "name": "Karadeniz Döner",
     "place": "Beşiktaş",
     "kind": "Döner",
