@@ -148,18 +148,20 @@
     "id": "zb5ygvhs08dtxkpdmh8h"
   },
   {
-    "city": "Bursa",
-    "kind": "Pideli Köfte",
-    "map": "https://share.google/8r2r8mOIMSl6xbxDs",
+    "id": "7purwblrb7io741ppfp8",
     "name": "Öz Kayıhan Pideli Köfte",
-    "note": "Sanırım bölge Kayıhan Çarşısı diye geçtiği için çok fazla Kayıhan pidecisi var linkten konuma bakmakta fayda var o yüzden pideli köfteyi burada tercih ettim hizmet oldukça iyi ikram olarak süt helvası ve çay da geliyor fiyatı ise diğer yerlere göre de ortalamaydı",
-    "photo": "images/7purwblrb7io741ppfp8.jpg",
     "place": "Osmangazi",
+    "kind": "Pideli Köfte",
+    "city": "Bursa",
     "price": "350-500",
+    "map": "https://share.google/8r2r8mOIMSl6xbxDs",
+    "note": "Sanırım bölge Kayıhan Çarşısı diye geçtiği için çok fazla Kayıhan pidecisi var linkten konuma bakmakta fayda var o yüzden pideli köfteyi burada tercih ettim hizmet oldukça iyi ikram olarak süt helvası ve çay da geliyor fiyatı ise diğer yerlere göre de ortalamaydı",
     "rating": 9,
     "rec": true,
+    "photo": "images/7purwblrb7io741ppfp8.jpg",
     "ts": 1796365963716,
-    "id": "7purwblrb7io741ppfp8"
+    "visit": "",
+    "level": "orta"
   },
   {
     "id": "7701ek3o4zy67b1f3fbt",
