@@ -540,18 +540,20 @@
     "level": "pahali"
   },
   {
-    "city": "İzmir",
-    "kind": "Tavuk",
-    "map": "https://share.google/L4LqXLRwzWt5Tl22r",
+    "id": "9g0ujrfcvuhw00q27m6a",
     "name": "Bitte",
-    "note": "Buraya 2-3 sene önce gitmiştim patatesi ve salatasına bayılmıştım. Burgeri de suluydu patatesi hala aynı şekilde duruyor mu bilmiyorum ama sırf onun için bile gidilir",
-    "photo": "images/9g0ujrfcvuhw00q27m6a.jpg",
     "place": "Bostanlı",
+    "kind": "Tavuk",
+    "city": "İzmir",
     "price": "400-700",
+    "map": "https://share.google/L4LqXLRwzWt5Tl22r",
+    "note": "Buraya 2-3 sene önce gitmiştim patatesi ve salatasına bayılmıştım. Burgeri de suluydu patatesi hala aynı şekilde duruyor mu bilmiyorum ama sırf onun için bile gidilir",
     "rating": 9,
     "rec": true,
+    "photo": "images/9g0ujrfcvuhw00q27m6a.jpg",
     "ts": 1796402202163,
-    "id": "9g0ujrfcvuhw00q27m6a"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İzmir",
