@@ -154,18 +154,20 @@
     "level": "orta"
   },
   {
-    "city": "İstanbul",
-    "kind": "Tatlı",
-    "map": "https://www.google.com/search?client=mobilesearchapp&sca_esv=5921214cd2287117&bih=844&biw=390&channel=iss&cs=0&hl=tr&rlz=1MDAPLA_trTR1220TR1220&v=449.2.1027427929&sxsrf=AKL5yDixZfI3vYBWZIY_emAkeo5e34AaQg%3A1796363239848&kgmid=%2Fg%2F11bx5pz91l&q=Haf%C4%B1z%20Mustafa%201864%20Meydan&shem=dlvs1%2Cepsd",
+    "id": "jx1xpzq7yw1sntdp80ab",
     "name": "Hafız Mustafa 1864",
-    "note": "Burayı bilmeyen yoktur zaten turistlerin de ilgi odağı bir yer gorselde bir üstteki tatlı Dubai gecesi mi yatsisi mi öyle bir şey bir sürü var onlardan çok ağır olduğu için tavsiye etmem fakat beyaz olan fıstıklı ala triliçe hafifligi ve lezzetiyle kesinlikle denenmesi gerekir. Burda dükkandan çok tatlıyı beğendiğimi söylemem gerekir. Fiyatlar oldukca pahali",
-    "photo": "images/jx1xpzq7yw1sntdp80ab.jpg",
     "place": "Beyoğlu",
+    "kind": "Tatlı",
+    "city": "İstanbul",
     "price": "400-1000",
+    "map": "https://www.google.com/search?client=mobilesearchapp&sca_esv=5921214cd2287117&bih=844&biw=390&channel=iss&cs=0&hl=tr&rlz=1MDAPLA_trTR1220TR1220&v=449.2.1027427929&sxsrf=AKL5yDixZfI3vYBWZIY_emAkeo5e34AaQg%3A1796363239848&kgmid=%2Fg%2F11bx5pz91l&q=Haf%C4%B1z%20Mustafa%201864%20Meydan&shem=dlvs1%2Cepsd",
+    "note": "Burayı bilmeyen yoktur zaten turistlerin de ilgi odağı bir yer gorselde bir üstteki tatlı Dubai gecesi mi yatsisi mi öyle bir şey bir sürü var onlardan çok ağır olduğu için tavsiye etmem fakat beyaz olan fıstıklı ala triliçe hafifligi ve lezzetiyle kesinlikle denenmesi gerekir. Burda dükkandan çok tatlıyı beğendiğimi söylemem gerekir. Fiyatlar oldukca pahali",
     "rating": 9,
     "rec": true,
+    "photo": "images/jx1xpzq7yw1sntdp80ab.jpg",
     "ts": 1796363220161,
-    "id": "jx1xpzq7yw1sntdp80ab"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "id": "zb5ygvhs08dtxkpdmh8h",
