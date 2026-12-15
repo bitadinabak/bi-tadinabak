@@ -446,18 +446,20 @@
     "id": "gp403ki5s1aaxnaaicb1"
   },
   {
-    "city": "İstanbul",
-    "kind": "Pide",
-    "map": "https://share.google/SvyCiSjIBXl0uNvch",
+    "id": "m6q4q65cl3kztfcy425j",
     "name": "Haçapuri",
-    "note": "Bu pideyi yemesi oldukça zordu ama lezzeti çok iyiydi bir daha gitsem kapali uzunu tercih ederim muhtemelen Söğütlüçesme metrobüs ve Marmara’ya yürüme mesafesinde",
-    "photo": "images/m6q4q65cl3kztfcy425j.jpg",
     "place": "Kadıköy",
+    "kind": "Pide",
+    "city": "İstanbul",
     "price": "500-800",
+    "map": "https://share.google/SvyCiSjIBXl0uNvch",
+    "note": "Bu pideyi yemesi oldukça zordu ama lezzeti çok iyiydi bir daha gitsem kapali uzunu tercih ederim muhtemelen Söğütlüçesme metrobüs ve Marmara’ya yürüme mesafesinde",
     "rating": 8,
     "rec": true,
+    "photo": "images/m6q4q65cl3kztfcy425j.jpg",
     "ts": 1796401527873,
-    "id": "m6q4q65cl3kztfcy425j"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "city": "İzmir",
