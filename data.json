@@ -278,18 +278,20 @@
     "level": "orta"
   },
   {
-    "city": "İstanbul",
-    "kind": "Lahmacun",
-    "map": "https://maps.app.goo.gl/9bNWqVusDnwwGJb47?g_st=ic",
+    "id": "rp16lw7kagc8l8ffoc2r",
     "name": "Antep Kuzu Lahmacun- Kilis Tava",
-    "note": "",
-    "photo": "images/rp16lw7kagc8l8ffoc2r.jpg",
     "place": "Bostancı",
+    "kind": "Lahmacun",
+    "city": "İstanbul",
     "price": "250-500",
+    "map": "https://maps.app.goo.gl/9bNWqVusDnwwGJb47?g_st=ic",
+    "note": "",
     "rating": 9,
     "rec": true,
+    "photo": "images/rp16lw7kagc8l8ffoc2r.jpg",
     "ts": 1796379476486,
-    "id": "rp16lw7kagc8l8ffoc2r"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İzmir",
