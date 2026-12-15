@@ -144,18 +144,20 @@
     "level": "uygun"
   },
   {
-    "city": "İzmir",
-    "kind": "Pide",
-    "map": "https://share.google/unOIlmU0SM9veI3ri",
+    "id": "kzphk89f17yzug22hkev",
     "name": "Meşhur Kuyum Pide Salonu",
-    "note": "Burası Numan Pide ile birlikte çok övülmüştü yine eski bir pideci. Numan Pideye göre fiyatlar daha uygun fakat lezzeti yarışamaz. Salata vasat. Hizmet pek yeterli değil. Kuşkaş denedim",
-    "photo": "images/kzphk89f17yzug22hkev.jpg",
     "place": "Konak",
+    "kind": "Pide",
+    "city": "İzmir",
     "price": "300-450",
+    "map": "https://share.google/unOIlmU0SM9veI3ri",
+    "note": "Burası Numan Pide ile birlikte çok övülmüştü yine eski bir pideci. Numan Pideye göre fiyatlar daha uygun fakat lezzeti yarışamaz. Salata vasat. Hizmet pek yeterli değil. Kuşkaş denedim",
     "rating": 8,
     "rec": true,
+    "photo": "images/kzphk89f17yzug22hkev.jpg",
     "ts": 1796335052853,
-    "id": "kzphk89f17yzug22hkev"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "city": "İzmir",
