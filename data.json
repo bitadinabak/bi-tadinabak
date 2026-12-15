@@ -350,18 +350,20 @@
     "id": "wmlusz9xa156hta5hv4i"
   },
   {
-    "city": "İstanbul",
-    "kind": "Nata",
-    "map": "https://share.google/UC31kVERudL3Imb7d",
+    "id": "hrovcc5ntwatqzqmp036",
     "name": "Moda Da Nata",
-    "note": "Son ziyaretimde tanesinin 150 lira olduğunu gördüm ufacık bir tatlı için oldukça pahalandığını söyleyebilirim. Ben bu tatlıyı çok seviyorum arkadaşınızla kahve eşliğinde oturup yiyebileceğiniz bir mekanı da var tavsiyedir",
-    "photo": "images/hrovcc5ntwatqzqmp036.jpg",
     "place": "Kadıköy",
+    "kind": "Nata",
+    "city": "İstanbul",
     "price": "150-200",
+    "map": "https://share.google/UC31kVERudL3Imb7d",
+    "note": "Son ziyaretimde tanesinin 150 lira olduğunu gördüm ufacık bir tatlı için oldukça pahalandığını söyleyebilirim. Ben bu tatlıyı çok seviyorum arkadaşınızla kahve eşliğinde oturup yiyebileceğiniz bir mekanı da var tavsiyedir",
     "rating": 9,
     "rec": true,
+    "photo": "images/hrovcc5ntwatqzqmp036.jpg",
     "ts": 1796389923874,
-    "id": "hrovcc5ntwatqzqmp036"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "city": "Gaziantep",
