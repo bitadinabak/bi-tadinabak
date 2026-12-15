@@ -90,18 +90,20 @@
     "id": "sgzi2yqctsaifqj401uw"
   },
   {
-    "city": "Bursa",
-    "kind": "Süt Helvası",
-    "map": "https://share.google/MfuTSDh38I7taeaV1",
+    "id": "4ww8dz4bylnp1ka181d7",
     "name": "Ünlü Pilavcı Engin Usta",
-    "note": "Bursa'da aradığım süt helvasını burda buldum. Yoğunluğuyla lezzetiyle kesin olarak en iyisi. Fiyatı da uygun",
-    "photo": "images/4ww8dz4bylnp1ka181d7.jpg",
     "place": "Osmangazi",
+    "kind": "Süt Helvası",
+    "city": "Bursa",
     "price": "100-200",
+    "map": "https://share.google/MfuTSDh38I7taeaV1",
+    "note": "Bursa'da aradığım süt helvasını burda buldum. Yoğunluğuyla lezzetiyle kesin olarak en iyisi. Fiyatı da uygun",
     "rating": 10,
     "rec": true,
+    "photo": "images/4ww8dz4bylnp1ka181d7.jpg",
     "ts": 1796336479585,
-    "id": "4ww8dz4bylnp1ka181d7"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "id": "ohq3d6y7354kxp2my4l2",
