@@ -1,5 +1,21 @@
 [
   {
+    "name": "Dostlar Fırını",
+    "place": "Konak",
+    "kind": "Boyoz",
+    "city": "İzmir",
+    "price": "50-150",
+    "map": "https://share.google/htXpOhJvUOG9jaaSY",
+    "note": "Boyoz için İzmir'in en bilindik mekanı çeşit çok ama biz sadesinden devam.",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797378918108.jpg",
+    "ts": 1797378920153,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797378920153"
+  },
+  {
     "id": "1797378638628",
     "name": "Kokoreççi Asım Usta",
     "place": "Bornova",
