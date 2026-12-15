@@ -1,5 +1,21 @@
 [
   {
+    "name": "Arka Pizzeria",
+    "place": "Bodrum",
+    "kind": "Pizza",
+    "city": "Muğla",
+    "price": "800-2000",
+    "map": "https://share.google/KcJkxNVkxQvH6KTuS",
+    "note": "Öncelikle mekan efsane plajın içinde resmen geceleri soğuk olabilir tek sıkıntısı o ama kesinlikle gidilmeli çiftseniz özellikle. İtalyan mutfağı ağırlıklı bir yer pizzalari lezzetliydi. Bodrum merkezde yer alıyor.",
+    "rating": 10,
+    "rec": true,
+    "photo": "images/1797295311019.jpg",
+    "ts": 1797295313689,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797295313689"
+  },
+  {
     "name": "Otantik Ocakbaşı",
     "place": "Bodrum",
     "kind": "Kebap",
