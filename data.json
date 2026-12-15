@@ -556,18 +556,20 @@
     "level": "orta"
   },
   {
-    "city": "İzmir",
-    "kind": "Döner",
-    "map": "https://share.google/5jTJBMPR3Xw7PMXiO",
+    "id": "rpj4tl2ju2ecx4d1r3k6",
     "name": "1990 Şaban Usta",
-    "note": "Buranin sahibi devretti sonra tekra kendi dükkanını açtı şu an aynı adla 3 dükkan falan olabilir. Dükkanda Şaban Usta’yi görürseniz doğru yerdesinizdir",
-    "photo": "images/rpj4tl2ju2ecx4d1r3k6.jpg",
     "place": "Gaziemir",
+    "kind": "Döner",
+    "city": "İzmir",
     "price": "300-600",
+    "map": "https://share.google/5jTJBMPR3Xw7PMXiO",
+    "note": "Buranin sahibi devretti sonra tekra kendi dükkanını açtı şu an aynı adla 3 dükkan falan olabilir. Dükkanda Şaban Usta’yi görürseniz doğru yerdesinizdir",
     "rating": 8,
     "rec": true,
+    "photo": "images/rpj4tl2ju2ecx4d1r3k6.jpg",
     "ts": 1796408418245,
-    "id": "rpj4tl2ju2ecx4d1r3k6"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İzmir",
