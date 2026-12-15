@@ -444,18 +444,20 @@
     "id": "2fejr4t3yvjpaevkzh8r"
   },
   {
-    "city": "İzmir",
-    "kind": "Lahmacun",
-    "map": "https://share.google/md2VE7ThSl3js31Fw",
+    "id": "yf21ega0clmbyx5dk8bd",
     "name": "Antepli Ramazan Usta",
-    "note": "İzmir’de lahmacun için tek geçerim. Hem Halep usulu hem de Antep usulunu denedim ikisi de lezzetli kebapları da mevcut çiğ köftesi de iyi.",
-    "photo": "images/yf21ega0clmbyx5dk8bd.jpg",
     "place": "Bayraklı",
+    "kind": "Lahmacun",
+    "city": "İzmir",
     "price": "250-700",
+    "map": "https://share.google/md2VE7ThSl3js31Fw",
+    "note": "İzmir’de lahmacun için tek geçerim. Hem Halep usulu hem de Antep usulunu denedim ikisi de lezzetli kebapları da mevcut çiğ köftesi de iyi.",
     "rating": 9,
     "rec": true,
+    "photo": "images/yf21ega0clmbyx5dk8bd.jpg",
     "ts": 1796391490725,
-    "id": "yf21ega0clmbyx5dk8bd"
+    "visit": "",
+    "level": "orta"
   },
   {
     "id": "txvzmzd4btrcs25axatc",
