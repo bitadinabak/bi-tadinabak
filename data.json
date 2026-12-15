@@ -1,5 +1,21 @@
 [
   {
+    "name": "Otantik Ocakbaşı",
+    "place": "Bodrum",
+    "kind": "Kebap",
+    "city": "Muğla",
+    "price": "700-1500",
+    "map": "https://share.google/RscvkJhyIMD2fmLBu",
+    "note": "Bodrum merkezde michelin yıldızlı bir kebapçı. 2-3 sene önce gittim o zamanlar fiyatı uygundu şu an baya pahalı ama lezzeti iyi.",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797294922694.jpg",
+    "ts": 1797294924571,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797294924571"
+  },
+  {
     "name": "Hold&Bite",
     "place": "Kaş",
     "kind": "Burger",
