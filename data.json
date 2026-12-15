@@ -128,18 +128,20 @@
     "level": "orta"
   },
   {
-    "city": "İzmir",
-    "kind": "Kebap",
-    "map": "https://share.google/RuxKIwExdMULSkXFf",
+    "id": "10nmcdzg8eky2dqxuq1h",
     "name": "Gül Kebap",
-    "note": "Gül Kebap Special tercih ettim 2 katlı Kemeraltı'nda bir dükkan. Doyurucuydu diyebilirim fakat süper bir lezzetti de diyemem. Fiyatını ise makul buldum 570 tl idi.",
-    "photo": "images/10nmcdzg8eky2dqxuq1h.jpg",
     "place": "Konak",
+    "kind": "Kebap",
+    "city": "İzmir",
     "price": "550-1000",
+    "map": "https://share.google/RuxKIwExdMULSkXFf",
+    "note": "Gül Kebap Special tercih ettim 2 katlı Kemeraltı'nda bir dükkan. Doyurucuydu diyebilirim fakat süper bir lezzetti de diyemem. Fiyatını ise makul buldum 570 tl idi.",
     "rating": 7,
     "rec": true,
+    "photo": "images/10nmcdzg8eky2dqxuq1h.jpg",
     "ts": 1796334361784,
-    "id": "10nmcdzg8eky2dqxuq1h"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "city": "İzmir",
