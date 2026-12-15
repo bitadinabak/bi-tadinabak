@@ -134,18 +134,20 @@
     "id": "jx1xpzq7yw1sntdp80ab"
   },
   {
-    "city": "Bursa",
-    "kind": "İskender kebap",
-    "map": "https://share.google/6RizkdgsHkxltbRC1",
+    "id": "zb5ygvhs08dtxkpdmh8h",
     "name": "Kebapçı Hüseyin Usta",
-    "note": "Kapanış saatine doğru gittiğim için midir bilmiyorum hizmet yetersizdi çok iskenderci bir insan değilim ama Bursa’ya yolunuz düşerse burada deneyebilirsiniz. Fiyatlar uçuk",
-    "photo": "images/zb5ygvhs08dtxkpdmh8h.jpg",
     "place": "Osmangazi",
+    "kind": "İskender kebap",
+    "city": "Bursa",
     "price": "800-1000",
+    "map": "https://share.google/6RizkdgsHkxltbRC1",
+    "note": "Kapanış saatine doğru gittiğim için midir bilmiyorum hizmet yetersizdi çok iskenderci bir insan değilim ama Bursa’ya yolunuz düşerse burada deneyebilirsiniz. Fiyatlar uçuk",
     "rating": 8,
     "rec": true,
+    "photo": "images/zb5ygvhs08dtxkpdmh8h.jpg",
     "ts": 1796364124932,
-    "id": "zb5ygvhs08dtxkpdmh8h"
+    "visit": "",
+    "level": "pahali"
   },
   {
     "id": "7purwblrb7io741ppfp8",
