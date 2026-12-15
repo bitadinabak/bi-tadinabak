@@ -1,5 +1,21 @@
 [
   {
+    "name": "Zeynel Ergin Gevrek Fırını",
+    "place": "Konak",
+    "kind": "Kumru",
+    "city": "İzmir",
+    "price": "100-200",
+    "map": "https://share.google/dLDSLz5r1Vas3yDCA",
+    "note": "Burası kumru olarak tek geçeceğim yer ama içinde peynir domates olan kumrudan bahsediyorum kahvaltıda akar. Gevreklerinin pek bir numarası yok bence",
+    "rating": 9,
+    "rec": true,
+    "photo": "images/1797341120325.jpg",
+    "ts": 1797341122161,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797341122161"
+  },
+  {
     "name": "Cihan Et",
     "place": "Bornova",
     "kind": "Et",
