@@ -1,5 +1,21 @@
 [
   {
+    "name": "Emektar Kebap",
+    "place": "Bornova",
+    "kind": "Kebap",
+    "city": "İzmir",
+    "price": "800-2000",
+    "map": "https://share.google/BQsVT5KCkfWmCirZR",
+    "note": "İzmir'de kebap olarak en iyi yerlerden biri ama oldukça pahalı görseldeki Mardin Kebabı ama diğer kebapları da lezzetli yer bulmak da oldukça zor rezervasyon lazım olabilir.",
+    "rating": 9,
+    "rec": true,
+    "photo": "images/1797335197944.jpg",
+    "ts": 1797335199909,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797335199909"
+  },
+  {
     "name": "Sasso Fried Chicken",
     "place": "Buca",
     "kind": "Burger",
