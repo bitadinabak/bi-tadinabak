@@ -432,18 +432,20 @@
     "id": "dx601sk50902f4zbiljb"
   },
   {
-    "city": "İstanbul",
-    "kind": "Pide",
-    "map": "https://share.google/irb2IiKkM9f4ehcbz",
+    "id": "gp403ki5s1aaxnaaicb1",
     "name": "Özdevelipide",
-    "note": "Develi pidesi benim yediğim en lezzetli pide kesinlikle fotoda kötü gözüktüğüne bakmayın(eski tel)bir dahaki gidişimde daha iyisini çekeceğim",
-    "photo": "images/gp403ki5s1aaxnaaicb1.jpg",
     "place": "Beyoğlu",
+    "kind": "Pide",
+    "city": "İstanbul",
     "price": "500-600",
+    "map": "https://share.google/irb2IiKkM9f4ehcbz",
+    "note": "Develi pidesi benim yediğim en lezzetli pide kesinlikle fotoda kötü gözüktüğüne bakmayın(eski tel)bir dahaki gidişimde daha iyisini çekeceğim",
     "rating": 10,
     "rec": true,
+    "photo": "images/gp403ki5s1aaxnaaicb1.jpg",
     "ts": 1796401229644,
-    "id": "gp403ki5s1aaxnaaicb1"
+    "visit": "",
+    "level": "orta"
   },
   {
     "id": "m6q4q65cl3kztfcy425j",
