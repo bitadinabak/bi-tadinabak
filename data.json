@@ -426,18 +426,20 @@
     "level": "uygun"
   },
   {
-    "city": "İstanbul",
-    "kind": "Tavuk",
-    "map": "https://share.google/BpjHBcKzltAXlRooM",
+    "id": "dx601sk50902f4zbiljb",
     "name": "Salt Fried Chicken",
-    "note": "Beşiktaş maç sonlarinin vazgeçilmez adresi. Zaten bilindik bir yer ve bir çok şubesi de var denemeyen denemeli",
-    "photo": "images/dx601sk50902f4zbiljb.jpg",
     "place": "Beşiktaş",
+    "kind": "Tavuk",
+    "city": "İstanbul",
     "price": "500-800",
+    "map": "https://share.google/BpjHBcKzltAXlRooM",
+    "note": "Beşiktaş maç sonlarinin vazgeçilmez adresi. Zaten bilindik bir yer ve bir çok şubesi de var denemeyen denemeli",
     "rating": 8,
     "rec": true,
+    "photo": "images/dx601sk50902f4zbiljb.jpg",
     "ts": 1796400437777,
-    "id": "dx601sk50902f4zbiljb"
+    "visit": "",
+    "level": "uygun"
   },
   {
     "id": "gp403ki5s1aaxnaaicb1",
