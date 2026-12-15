@@ -1,5 +1,21 @@
 [
   {
+    "name": "Meşhur Hisarönü Şambalicisi",
+    "place": "Konak",
+    "kind": "Şambali",
+    "city": "İzmir",
+    "price": "90-150",
+    "map": "https://share.google/EXTC7XibTdpc68IfL",
+    "note": "Kemeraltı'ndaki bu yer en meşhur şambalici olarak biliniyor bence canı tatlı çekenler için çayın kahvenin yanında denenebilecek bir lezzet fıstığa çok gerek olmasa da arasında mutlaka kaymak koydurun",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797296490787.jpg",
+    "ts": 1797296492496,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797296492496"
+  },
+  {
     "name": "Paşa Döner",
     "place": "Buca",
     "kind": "Döner",
