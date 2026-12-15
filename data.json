@@ -350,18 +350,20 @@
     "level": "orta"
   },
   {
-    "city": "İzmir",
-    "kind": "Boşnak Böregi",
-    "map": "https://share.google/x39r9Z7lNJJMAaTWp",
+    "id": "5bxlflmmu3wnnxapy4ds",
     "name": "Ege Sancak Börek Dünyası",
-    "note": "Sabah erken saatte kahvaltı için gelmeniz gerekir öğlen kapanıyordu ama son durumunu bilmiyorum. Kuru etli cheddarli börek çayla akıyor peynirlisi de tavsiyedir.",
-    "photo": "images/5bxlflmmu3wnnxapy4ds.jpg",
     "place": "Çamdibi",
+    "kind": "Boşnak Böregi",
+    "city": "İzmir",
     "price": "200-400",
+    "map": "https://share.google/x39r9Z7lNJJMAaTWp",
+    "note": "Sabah erken saatte kahvaltı için gelmeniz gerekir öğlen kapanıyordu ama son durumunu bilmiyorum. Kuru etli cheddarli börek çayla akıyor peynirlisi de tavsiyedir.",
     "rating": 10,
     "rec": true,
+    "photo": "images/5bxlflmmu3wnnxapy4ds.jpg",
     "ts": 1796380664310,
-    "id": "5bxlflmmu3wnnxapy4ds"
+    "visit": "",
+    "level": "orta"
   },
   {
     "city": "İzmir",
