@@ -1,5 +1,21 @@
 [
   {
+    "name": "Buca Tostçusu",
+    "place": "Buca",
+    "kind": "Tost",
+    "city": "İzmir",
+    "price": "200-350",
+    "map": "https://share.google/r9L0VVltmk9OGReCL",
+    "note": "Buca Tostçusu sucuğunu ve peynirini cidden iyi yerden seçiyor ki bu lezzetine de yansıyor. Yakınlarında olduğum zamanlar sıklıkla giderim fiyatı da uygun",
+    "rating": 9,
+    "rec": true,
+    "photo": "images/1797376118774.jpg",
+    "ts": 1797376122894,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797376122894"
+  },
+  {
     "name": "Karamel Dondurma",
     "place": "Buca",
     "kind": "Dondurma",
