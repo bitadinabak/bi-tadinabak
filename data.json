@@ -1,5 +1,21 @@
 [
   {
+    "name": "Mersinli Ciğerci Apo",
+    "place": "Bayraklı",
+    "kind": "Ciğer",
+    "city": "İzmir",
+    "price": "500-1000",
+    "map": "https://share.google/NPw2K0WbkJllcsx8M",
+    "note": "Çok ciğer seven biri değilim ama burası hizmet olarak baya iyi mezeler de iyi kalabalık arkadaş gruplarıyla gidilebilecek bir mekan",
+    "rating": 9,
+    "rec": true,
+    "photo": "images/1797463903037.jpg",
+    "ts": 1797463904941,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797463904941"
+  },
+  {
     "name": "Bizim Lokanta",
     "place": "Konak",
     "kind": "Ev Yemekleri",
