@@ -1,5 +1,21 @@
 [
   {
+    "name": "Ayşa",
+    "place": "Konak",
+    "kind": "Börek- Meze",
+    "city": "İzmir",
+    "price": "300-600",
+    "map": "https://share.google/bIUne6fjTbGq3VFxb",
+    "note": "Kemeraltı'nda bir hanın içindeydi sanırım burası mekan olarak çok iyi michelin yıldızı bence sonuna kadar hakediyor seçtiğiniz ürünler tartılarak fiyatlandırılıyor. Boşnak börekleri de lezzetli. Trileçesini de denedim onu da beğenmiştim.",
+    "rating": 10,
+    "rec": true,
+    "photo": "images/1797380304588.jpg",
+    "ts": 1797380306698,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797380306698"
+  },
+  {
     "name": "Saray Muhallebicisi",
     "place": "Beyoğlu",
     "kind": "Tatlı",
