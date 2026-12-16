@@ -1,5 +1,21 @@
 [
   {
+    "name": "Bizim Lokanta",
+    "place": "Konak",
+    "kind": "Ev Yemekleri",
+    "city": "İzmir",
+    "price": "400-700",
+    "map": "https://share.google/BFL1w9RSaHqYeTGHa",
+    "note": "Dışarda ev yemeği pek tercih etmem ama kemeraltı'ndaki bu lokanta cidden iyi yapıyor işi fiyatlar tuzlu ama",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797463482239.jpg",
+    "ts": 1797463484278,
+    "visit": "",
+    "level": "orta",
+    "id": "1797463484278"
+  },
+  {
     "name": "Ayşa",
     "place": "Konak",
     "kind": "Börek- Meze",
