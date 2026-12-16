@@ -1,21 +1,5 @@
 [
   {
-    "id": "1797465337808",
-    "name": "Osman Usta Antalya Börekçisi",
-    "place": "Konak",
-    "kind": "Börek",
-    "city": "İzmir",
-    "price": "200-500",
-    "map": "https://share.google/wfp7LLMXWSCmf4raa",
-    "note": "Öncelikle dükkan küçücük içeride oturacak yer yok oldukça soğuk bir havada dışarıda yemeye çalıştım peynirli seçeneği yok ve kaşarlı yumurtalı tercih ettim en makülü olarak ama sıradan bir lezzete bu kadar pahalı börek olmaz diye düşünüyorum hani gözünüzün önünde falan yapıyorlar iyi güzel de bence abartı olmuş",
-    "rating": 4,
-    "rec": false,
-    "photo": "images/1797465449467.jpg",
-    "ts": 1797465337808,
-    "visit": "",
-    "level": "pahali"
-  },
-  {
     "id": "1797464964779",
     "name": "İmam Çağdaş",
     "place": "Şahinbey",
