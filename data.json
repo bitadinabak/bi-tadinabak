@@ -1,5 +1,21 @@
 [
   {
+    "name": "Tatar Salim",
+    "place": "Kadıköy",
+    "kind": "Döner",
+    "city": "İstanbul",
+    "price": "700-1000",
+    "map": "https://share.google/wWQKVrrLIqpFaurh0",
+    "note": "Fiyat burda inanılmaz çok ya 1 kere gittim bir daha gitmem muhtemelen burda da salata iyiydi diye hatırlıyorum eti iyi zaten",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797379541914.jpg",
+    "ts": 1797379544034,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797379544034"
+  },
+  {
     "name": "Dostlar Fırını",
     "place": "Konak",
     "kind": "Boyoz",
