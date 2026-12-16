@@ -1,5 +1,21 @@
 [
   {
+    "name": "Etse Et Şükr-Et",
+    "place": "Şehitkamil",
+    "kind": "Kebap",
+    "city": "Gaziantep",
+    "price": "500-1000",
+    "map": "https://share.google/kGrntuBxJPAA8yMRk",
+    "note": "Foto bana ait değil gittiğim zaman çekmemişim ancak burası bana uygun gelmişti şuanki durum nedir bilmiyorum. Kartal tikesi ve maraş tabaklığı falan burada meşhur galiba yolunuz düşerse denenir.",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797464849355.jpg",
+    "ts": 1797464851694,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797464851694"
+  },
+  {
     "id": "1797464518173",
     "name": "Koçak Baklava",
     "place": "Şehitkamil",
