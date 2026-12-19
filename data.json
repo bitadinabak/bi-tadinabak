@@ -1,5 +1,21 @@
 [
   {
+    "name": "Meşhur Kahraman Sokağı Boyozcusu",
+    "place": "Konak",
+    "kind": "Boyoz",
+    "city": "İzmir",
+    "price": "15-20",
+    "map": "https://share.google/U2GbzhbSbJz3PLmvB",
+    "note": "Boyoz olarak İzmir'deki en iyi 2 yerden biri bura. Dostlara göre ucuz da aynı zamanda. Kemeraltı'na yine yakın bir yerde deneyebilirsiniz",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797706830329.jpg",
+    "ts": 1797706832269,
+    "visit": "",
+    "level": "uygun",
+    "id": "1797706832269"
+  },
+  {
     "id": "1797464964779",
     "name": "İmam Çağdaş",
     "place": "Şahinbey",
