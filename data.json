@@ -1,5 +1,21 @@
 [
   {
+    "name": "Sütten",
+    "place": "İzmit",
+    "kind": "Tatlı",
+    "city": "Kocaeli",
+    "price": "250-400",
+    "map": "https://share.google/vkZaX5fGlDXVKcBbq",
+    "note": "Dükkan ufak ama tatlılar lezzetli sütlaç ve dondurmalar tavsiyedir",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797710075677.jpg",
+    "ts": 1797710077477,
+    "visit": "",
+    "level": "",
+    "id": "1797710077477"
+  },
+  {
     "name": "Küçük Ev Resturant",
     "place": "Kartepe",
     "kind": "Et",
