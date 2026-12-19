@@ -1,5 +1,21 @@
 [
   {
+    "name": "Mahir Lokantası",
+    "place": "Beyoğlu",
+    "kind": "Lahmacun",
+    "city": "İstanbul",
+    "price": "300-2000",
+    "map": "https://share.google/B0Y34VaOjzRKPVrdD",
+    "note": "Taksimdeki restoranını denedim görseldeki içli köftesi lezzetli ama çok doldurulmuş lahmacunu çıtırdı beğendim kapısında çok sıra bekliyorsunuz o kötü",
+    "rating": 8,
+    "rec": true,
+    "photo": "images/1797708958083.jpg",
+    "ts": 1797708959922,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797708959922"
+  },
+  {
     "name": "Ceviz Ağacı",
     "place": "Kadıköy",
     "kind": "Tatlı",
