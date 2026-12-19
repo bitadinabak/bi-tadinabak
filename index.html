@@ -94,14 +94,12 @@ button:disabled{opacity:.6;cursor:wait}
   </div>
   <div class="rate"><span>Puan:</span><div id="stars" class="stars"></div><b><span id="rv">4</span>/5</b></div>
   <textarea id="note" placeholder="Ne yedim, nasıldı? (isteğe bağlı)" maxlength="400"></textarea>
-  <label class="chk"><input type="checkbox" id="rec" checked> Tavsiye ederim</label>
   <button class="primary" type="submit" id="add">Ekle</button>
   <button type="button" id="cancel" hidden>Vazgeç</button>
 </form>
 
 <div class="bar">
   <button data-f="all" class="act">Hepsi</button>
-  <button data-f="rec">Tavsiye ettiklerim</button>
   <button data-f="ucuz">⭐ Uygun ve güzel</button>
   <button data-f="deger">💎 Pahalı ama değer</button>
   <span class="sp"></span>
@@ -245,7 +243,7 @@ button:disabled{opacity:.6;cursor:wait}
     up.then(function(pid){
       var d={
         name:$("name").value.trim(), place:$("place").value.trim(), kind:$("kind").value.trim(),
-        city:$("city").value.trim(), price:$("price").value.trim(), map:$("maplink").value.trim(), note:$("note").value.trim(), rating:rating, rec:$("rec").checked,
+        city:$("city").value.trim(), price:$("price").value.trim(), map:$("maplink").value.trim(), note:$("note").value.trim(), rating:rating,
         photo:pid, ts:Date.now(), visit:$("vy").value?$("vy").value+($("vm").value?"-"+$("vm").value:""):"", level:document.querySelector("input[name=level]:checked").value
       };
       if(editId){
@@ -255,7 +253,7 @@ button:disabled{opacity:.6;cursor:wait}
       }
       return store.add(d);
     }).then(function(){
-      $("info").textContent="Kaydedildi ✓ Ziyaretçiler 1-2 dakika içinde görür."; $("f").reset(); rating=8; drawStars(); $("rec").checked=true; editId=null; $("add").textContent="Ekle"; $("cancel").hidden=true; $("editing").hidden=true;
+      $("info").textContent="Kaydedildi ✓ Ziyaretçiler 1-2 dakika içinde görür."; $("f").reset(); rating=8; drawStars(); editId=null; $("add").textContent="Ekle"; $("cancel").hidden=true; $("editing").hidden=true;
     }).catch(function(err){ fail("Kaydedilemedi",err); })
     .then(function(){btn.disabled=false;});
   };
@@ -273,14 +271,14 @@ button:disabled{opacity:.6;cursor:wait}
   };
   $("sort").onchange=render;
   $("cityf").onchange=render;
-  $("cancel").onclick=function(){ editId=null; $("f").reset(); rating=8; drawStars(); $("rec").checked=true; $("add").textContent="Ekle"; $("editing").hidden=true; this.hidden=true; };
+  $("cancel").onclick=function(){ editId=null; $("f").reset(); rating=8; drawStars(); $("add").textContent="Ekle"; $("editing").hidden=true; this.hidden=true; };
   $("lb").onclick=function(){this.classList.remove("on");};
   document.addEventListener("keydown",function(e){ if(e.key==="Escape") $("lb").classList.remove("on"); });
 
   function visible(){
     var cf=$("cityf").value;
     var l=items.filter(function(x){var good=(x.rating|0)>=8, lf=$("levelf").value;
-      var ok=filter==="all"||(filter==="rec"&&x.rec)||(filter==="ucuz"&&x.level==="uygun"&&good)||(filter==="deger"&&x.level==="pahali"&&good);
+      var ok=filter==="all"||(filter==="ucuz"&&x.level==="uygun"&&good)||(filter==="deger"&&x.level==="pahali"&&good);
       return ok&&(!lf||x.level===lf)&&(!cf||(x.city||x.place)===cf);});
     l=l.slice().sort(function(a,b){
       if($("sort").value==="top"&&b.rating!==a.rating) return b.rating-a.rating;
@@ -315,11 +313,10 @@ button:disabled{opacity:.6;cursor:wait}
       var meta=[x.city,x.place,x.kind].filter(Boolean).join(" · ");
       if(meta) c.appendChild(el("div","meta",meta));
       if(x.note) c.appendChild(el("p","note",x.note));
-      if(x.rec) c.appendChild(el("span","tag","Tavsiye ederim"));
       if(x.price||LEVELS[x.level]||visitText(x.visit)){
         var pr=el("div","pr");
         if(LEVELS[x.level]) pr.appendChild(el("span","tag "+x.level,LEVELS[x.level]));
-        if(x.price) pr.appendChild(el("span","meta","💰 "+x.price+(/₺|tl/i.test(x.price)?"":" ₺")+" · "+(visitText(x.visit)?visitText(x.visit)+" fiyatı":"gittiği zamanki fiyat")));
+        if(x.price) pr.appendChild(el("span","meta","💰 "+x.price+(/₺|tl/i.test(x.price)?"":" ₺")+(visitText(x.visit)?" · "+visitText(x.visit)+" fiyatı":"")));
         else if(visitText(x.visit)) pr.appendChild(el("span","meta","📅 "+visitText(x.visit)));
         c.appendChild(pr);
       }
@@ -332,7 +329,7 @@ button:disabled{opacity:.6;cursor:wait}
         var ed=el("button","del","Düzenle");
         ed.onclick=function(){
           editId=x.id; $("name").value=x.name||""; $("city").value=x.city||""; $("place").value=x.place||""; $("kind").value=x.kind||"";
-          $("price").value=x.price||""; $("maplink").value=x.map||""; $("note").value=x.note||""; $("rec").checked=!!x.rec; var vp=(x.visit||"").split("-"); $("vy").value=vp[0]||""; $("vm").value=vp[1]||""; document.querySelector('input[name=level][value="'+(LEVELS[x.level]?x.level:"")+'"]').checked=true;
+          $("price").value=x.price||""; $("maplink").value=x.map||""; $("note").value=x.note||""; var vp=(x.visit||"").split("-"); $("vy").value=vp[0]||""; $("vm").value=vp[1]||""; document.querySelector('input[name=level][value="'+(LEVELS[x.level]?x.level:"")+'"]').checked=true;
           rating=Math.max(1,Math.min(10,x.rating|0))||8; drawStars();
           $("add").textContent="Kaydet"; $("cancel").hidden=false;
           $("editing").hidden=false; $("editing").textContent="Düzenleniyor: "+(x.name||"")+" — Kaydet’e basınca bu kayıt güncellenir, yeni kayıt eklenmez."; $("f").scrollIntoView({behavior:"smooth"});
@@ -356,7 +353,7 @@ button:disabled{opacity:.6;cursor:wait}
 
   $("copy").onclick=function(){
     var txt=visible().map(function(x){
-      return x.name+" — "+fmt(x.rating)+"/5"+(x.price?" "+x.price:"")+(x.place?" ("+x.place+")":"")+(x.rec?" ✓ tavsiye":"")+(x.note?"\n  "+x.note:"");
+      return x.name+" — "+fmt(x.rating)+"/5"+(x.price?" "+x.price:"")+(x.place?" ("+x.place+")":"")+(x.note?"\n  "+x.note:"");
     }).join("\n");
     if(!txt) return;
     var done=function(){ $("copy").textContent="Kopyalandı ✓"; setTimeout(function(){$("copy").textContent="Listeyi kopyala"},1500); };
