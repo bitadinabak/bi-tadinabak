@@ -1,5 +1,21 @@
 [
   {
+    "name": "Ceviz Ağacı",
+    "place": "Kadıköy",
+    "kind": "Tatlı",
+    "city": "İstanbul",
+    "price": "500-1500",
+    "map": "https://share.google/JxF9cW8J2h8zTt054",
+    "note": "Tatlılarıyla meşhur bu yerde ki onları da denedim baya iyiydi bu sefer bayadır denemek istediğim beef wellingtonu deneme fırsatı buldum ve oldukça beğendim daha iyi yapan yerler mutlaka vardır ama ete doyduk",
+    "rating": 9,
+    "rec": true,
+    "photo": "images/1797708772837.jpg",
+    "ts": 1797708776079,
+    "visit": "",
+    "level": "pahali",
+    "id": "1797708776080"
+  },
+  {
     "name": "Alioğlu İskender",
     "place": "Büyükçekmece",
     "kind": "İskender",
