@@ -1,5 +1,20 @@
 [
   {
+    "name": "Sütlüce Kadayıf",
+    "place": "Karşıyaka",
+    "kind": "Tatlı",
+    "city": "İzmir",
+    "price": "250-400",
+    "map": "https://share.google/GNFlcfBaWV89k6Av2",
+    "note": "İlk olarak uşakta denemiştim İzmir'e şube açınca burda da denedim gerçekten de sütlü kadayıf güzel bir icat olmuş. Birçok ilde şubeleri var denenmesi gereken bir lezzet.",
+    "rating": 8,
+    "photo": "images/1797794963762.jpg",
+    "ts": 1797794966713,
+    "visit": "",
+    "level": "orta",
+    "id": "1797794966713"
+  },
+  {
     "name": "Sütten",
     "place": "İzmit",
     "kind": "Tatlı",
