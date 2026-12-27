@@ -1,5 +1,20 @@
 [
   {
+    "name": "Sinop Mantı",
+    "place": "Kadıköy",
+    "kind": "Mantı",
+    "city": "İstanbul",
+    "price": "500-1000",
+    "map": "https://share.google/AGb3xk5MwbMj1MG01",
+    "note": "Burasını daha önce duymuştum İzmir'e dönmeden önce öğlen yemeği olarak burayı tercih ettim. Karışık istedim ve bence ceviz çok yakışmış mantıya Sinop'ta da böyle yapılıyor sanırım fiyatı ise pahalı bence",
+    "rating": 9,
+    "photo": "images/1798399157564.jpg",
+    "ts": 1798399159360,
+    "visit": "",
+    "level": "pahali",
+    "id": "1798399159360"
+  },
+  {
     "name": "Sütlüce Kadayıf",
     "place": "Karşıyaka",
     "kind": "Tatlı",
