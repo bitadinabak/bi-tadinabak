@@ -1,5 +1,20 @@
 [
   {
+    "name": "Kısmet Pide",
+    "place": "Nazilli",
+    "kind": "Pide",
+    "city": "Aydın",
+    "price": "",
+    "map": "https://share.google/ysYJzg49Y6QJvqgJW",
+    "note": "Askerlik dönüşü yol üstünde meşhur olduğu için deneyelim dedik nazilli pidesi gerçekten iyi yapıyorlar tahinli pidesi de meşhurmuş ama ben sevmediğim için yemedim",
+    "rating": 9,
+    "photo": "images/1798834822391.jpg",
+    "ts": 1798834824613,
+    "visit": "",
+    "level": "uygun",
+    "id": "1798834824613"
+  },
+  {
     "id": "1798399159360",
     "name": "Sinop Mantı",
     "place": "Kadıköy",
